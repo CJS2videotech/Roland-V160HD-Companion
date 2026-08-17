@@ -352,7 +352,7 @@
               <span class="text-[10px] font-bold block uppercase font-sans" :class="activeTheme === 'light' ? 'text-slate-500' : 'text-[#94a3b8]'">SCREEN GUIDE REFERENCE:</span>
               <div class="rounded-lg overflow-hidden border bg-slate-950 min-h-[160px] flex items-center justify-center"
                    :class="activeTheme === 'light' ? 'border-slate-200' : 'border-emerald-900/50'">
-                <img src="./assets/1. Roland Menu Exit Enter Knob Closeup.jpg" loading="eager" decoding="async" class="w-full max-h-48 object-contain rounded-lg" />
+                <img src="./assets/1. Roland Menu Exit Enter Knob Closeup.jpg" loading="lazy" decoding="async" class="w-full max-h-48 object-contain rounded-lg" />
               </div>
             </div>
           </div>
@@ -395,7 +395,7 @@
             <div class="space-y-1">
               <span class="text-[10px] font-bold block uppercase font-sans text-slate-500">SWITCHER REAR PANEL (HDMI OUT 3):</span>
               <div class="rounded-lg overflow-hidden border border-slate-800 bg-slate-950 min-h-[160px] flex items-center justify-center">
-                <img src="./assets/2. Roland Outs Ins Closeup HDMI OUT 3 for Preview Monitor .JPG" loading="eager" decoding="async" class="w-full max-h-48 object-contain mx-auto" />
+                <img src="./assets/2. Roland Outs Ins Closeup HDMI OUT 3 for Preview Monitor .JPG" loading="lazy" decoding="async" class="w-full max-h-48 object-contain mx-auto" />
               </div>
             </div>
           </div>
@@ -428,13 +428,13 @@
             <div class="space-y-1">
               <span class="text-[10px] font-bold block uppercase font-sans text-slate-500">Laptop HDMI Connection:</span>
               <div class="rounded-lg overflow-hidden border border-slate-800 bg-slate-950 min-h-[160px] flex items-center justify-center">
-                <img src="./assets/Laptop with HDMI.jpg" loading="eager" decoding="async" class="w-full max-h-48 object-contain rounded-lg" />
+                <img src="./assets/Laptop with HDMI.jpg" loading="lazy" decoding="async" class="w-full max-h-48 object-contain rounded-lg" />
               </div>
             </div>
             <div class="space-y-1">
               <span class="text-[10px] font-bold block uppercase font-sans text-slate-500">Switcher Rear Panel (HDMI INPUT 1):</span>
               <div class="relative rounded-lg overflow-hidden border border-slate-800 bg-slate-950 min-h-[160px] flex items-center justify-center">
-                <img src="./assets/3. Roland Outs Ins Closeup HDMI 1.JPG" loading="eager" decoding="async" class="w-full max-h-48 object-contain mx-auto" />
+                <img src="./assets/3. Roland Outs Ins Closeup HDMI 1.JPG" loading="lazy" decoding="async" class="w-full max-h-48 object-contain mx-auto" />
               </div>
             </div>
           </div>
@@ -521,7 +521,7 @@
           <div class="pt-4 border-t border-slate-800/60 space-y-1.5 font-sans">
             <span class="text-[10px] font-bold block uppercase font-sans text-slate-500 text-center">Physical Switcher Button Panel:</span>
             <div class="rounded-lg overflow-hidden border border-slate-800 bg-slate-950 min-h-[120px] flex items-center justify-center max-w-md mx-auto">
-              <img src="./assets/4. Roland PGM PST Buttons Closeup.jpg" loading="eager" decoding="async" class="w-full max-h-40 object-contain rounded-lg" />
+              <img src="./assets/4. Roland PGM PST Buttons Closeup.jpg" loading="lazy" decoding="async" class="w-full max-h-40 object-contain rounded-lg" />
             </div>
           </div>
         </div>
@@ -956,6 +956,14 @@
                  </span>
                  <h4 :class="activeTheme === 'light' ? 'text-slate-855' : 'text-white'" class="text-xs font-bold group-hover:text-[#ff0000] transition-colors">Setup & Overview</h4>
                  <p :class="activeTheme === 'light' ? 'text-slate-550' : 'text-[#94a3b8]'" class="text-[11px] leading-relaxed font-serif">Roland Pro A/V official overview video covering hardware features, inputs/outputs, and multi-view setup.</p>
+
+                 <!-- Local Video Placeholder -->
+                 <div class="mt-3" @click.prevent>
+                   <video class="w-full rounded-lg bg-slate-900 border border-slate-800" controls preload="none" poster="">
+                     <source src="" type="video/mp4">
+                     Your browser does not support the video tag.
+                   </video>
+                 </div>
                </div>
                <span :class="activeTheme === 'light' ? 'text-slate-400 group-hover:text-slate-900' : 'text-[#94a3b8] group-hover:text-[#ffffff]'" class="text-[10px] font-bold flex items-center gap-1 mt-4 transition-colors">
                  WATCH VIDEO <i data-lucide="play" class="w-3 h-3"></i>
@@ -972,6 +980,14 @@
                  </span>
                  <h4 :class="activeTheme === 'light' ? 'text-slate-855' : 'text-white'" class="text-xs font-bold group-hover:text-[#ff0000] transition-colors">Audio Mixing & Streaming</h4>
                  <p :class="activeTheme === 'light' ? 'text-slate-550' : 'text-[#94a3b8]'" class="text-[11px] leading-relaxed font-serif">Official Roland video covering gain staging, USB-C stream setup, and configuring audio buses/AUX routing.</p>
+
+                 <!-- Local Video Placeholder -->
+                 <div class="mt-3" @click.prevent>
+                   <video class="w-full rounded-lg bg-slate-900 border border-slate-800" controls preload="none" poster="">
+                     <source src="" type="video/mp4">
+                     Your browser does not support the video tag.
+                   </video>
+                 </div>
                </div>
                <span :class="activeTheme === 'light' ? 'text-slate-400 group-hover:text-slate-900' : 'text-[#94a3b8] group-hover:text-[#ffffff]'" class="text-[10px] font-bold flex items-center gap-1 mt-4 transition-colors">
                  WATCH VIDEO <i data-lucide="play" class="w-3 h-3"></i>
